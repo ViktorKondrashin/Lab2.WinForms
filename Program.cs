@@ -1,3 +1,5 @@
+using System.Globalization;
+
 namespace Lab2.WinForms
 {
     internal static class Program
@@ -8,10 +10,11 @@ namespace Lab2.WinForms
         [STAThread]
         static void Main()
         {
+            Thread.CurrentThread.CurrentUICulture = new CultureInfo("ru-RU");
             // To customize application configuration such as set high DPI settings or default font,
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
+            Application.Run(new MainForm());
         }
     }
 }
