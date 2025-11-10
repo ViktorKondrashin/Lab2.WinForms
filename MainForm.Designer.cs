@@ -29,27 +29,53 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
-            menuStrip1 = new MenuStrip();
+            mainMenuStrip = new MenuStrip();
+            Timer = new ToolStripMenuItem();
+            Start = new ToolStripMenuItem();
+            Stop = new ToolStripMenuItem();
+            mainMenuStrip.SuspendLayout();
             SuspendLayout();
             // 
-            // menuStrip1
+            // mainMenuStrip
             // 
-            resources.ApplyResources(menuStrip1, "menuStrip1");
-            menuStrip1.Name = "menuStrip1";
+            resources.ApplyResources(mainMenuStrip, "mainMenuStrip");
+            mainMenuStrip.Items.AddRange(new ToolStripItem[] { Timer });
+            mainMenuStrip.Name = "mainMenuStrip";
+            // 
+            // Timer
+            // 
+            resources.ApplyResources(Timer, "Timer");
+            Timer.DropDownItems.AddRange(new ToolStripItem[] { Start, Stop });
+            Timer.Name = "Timer";
+            // 
+            // Start
+            // 
+            resources.ApplyResources(Start, "Start");
+            Start.Name = "Start";
+            // 
+            // Stop
+            // 
+            resources.ApplyResources(Stop, "Stop");
+            Stop.Name = "Stop";
             // 
             // MainForm
             // 
             resources.ApplyResources(this, "$this");
             AutoScaleMode = AutoScaleMode.Font;
-            Controls.Add(menuStrip1);
-            MainMenuStrip = menuStrip1;
+            Controls.Add(mainMenuStrip);
+            MainMenuStrip = mainMenuStrip;
             Name = "MainForm";
+            mainMenuStrip.ResumeLayout(false);
+            mainMenuStrip.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private MenuStrip menuStrip1;
+        private MenuStrip mainMenuStrip;
+        private ToolStripMenuItem Timer;
+        private ToolStripMenuItem Start;
+        private ToolStripMenuItem Stop;
     }
 }
