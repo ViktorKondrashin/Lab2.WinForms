@@ -136,4 +136,22 @@
   <data name="Timer.Text" xml:space="preserve">
     <value>&amp;Таймер</value>
   </data>
+  <data name="labelMoskow.Size" type="System.Drawing.Size, System.Drawing">
+    <value>82, 25</value>
+  </data>
+  <data name="labelMoskow.Text" xml:space="preserve">
+    <value>Москва:</value>
+  </data>
+  <data name="labelLondon.Size" type="System.Drawing.Size, System.Drawing">
+    <value>83, 25</value>
+  </data>
+  <data name="labelLondon.Text" xml:space="preserve">
+    <value>Лондон:</value>
+  </data>
+  <data name="labelVladivostok.Size" type="System.Drawing.Size, System.Drawing">
+    <value>126, 25</value>
+  </data>
+  <data name="labelVladivostok.Text" xml:space="preserve">
+    <value>Владивосток:</value>
+  </data>
 </root>
