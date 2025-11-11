@@ -34,8 +34,8 @@
             Start = new ToolStripMenuItem();
             Stop = new ToolStripMenuItem();
             txtLondon = new TextBox();
-            textVladivostok = new TextBox();
-            textMoscow = new TextBox();
+            txtVladivostok = new TextBox();
+            txtMoscow = new TextBox();
             labelMoskow = new Label();
             labelLondon = new Label();
             labelVladivostok = new Label();
@@ -44,27 +44,27 @@
             // 
             // mainMenuStrip
             // 
-            resources.ApplyResources(mainMenuStrip, "mainMenuStrip");
             mainMenuStrip.BackColor = SystemColors.Control;
             mainMenuStrip.Items.AddRange(new ToolStripItem[] { Timer });
+            resources.ApplyResources(mainMenuStrip, "mainMenuStrip");
             mainMenuStrip.Name = "mainMenuStrip";
             // 
             // Timer
             // 
-            resources.ApplyResources(Timer, "Timer");
             Timer.DropDownItems.AddRange(new ToolStripItem[] { Start, Stop });
             Timer.Name = "Timer";
+            resources.ApplyResources(Timer, "Timer");
             // 
             // Start
             // 
-            resources.ApplyResources(Start, "Start");
             Start.Name = "Start";
+            resources.ApplyResources(Start, "Start");
             Start.Click += Start_Click;
             // 
             // Stop
             // 
-            resources.ApplyResources(Stop, "Stop");
             Stop.Name = "Stop";
+            resources.ApplyResources(Stop, "Stop");
             Stop.Click += Stop_Click;
             // 
             // txtLondon
@@ -74,20 +74,20 @@
             txtLondon.ReadOnly = true;
             txtLondon.TabStop = false;
             // 
-            // textVladivostok
+            // txtVladivostok
             // 
-            resources.ApplyResources(textVladivostok, "textVladivostok");
-            textVladivostok.Name = "textVladivostok";
-            textVladivostok.ReadOnly = true;
-            textVladivostok.TabStop = false;
+            resources.ApplyResources(txtVladivostok, "txtVladivostok");
+            txtVladivostok.Name = "txtVladivostok";
+            txtVladivostok.ReadOnly = true;
+            txtVladivostok.TabStop = false;
             // 
-            // textMoscow
+            // txtMoscow
             // 
-            textMoscow.AcceptsReturn = true;
-            resources.ApplyResources(textMoscow, "textMoscow");
-            textMoscow.Name = "textMoscow";
-            textMoscow.ReadOnly = true;
-            textMoscow.TabStop = false;
+            txtMoscow.AcceptsReturn = true;
+            resources.ApplyResources(txtMoscow, "txtMoscow");
+            txtMoscow.Name = "txtMoscow";
+            txtMoscow.ReadOnly = true;
+            txtMoscow.TabStop = false;
             // 
             // labelMoskow
             // 
@@ -112,9 +112,9 @@
             Controls.Add(labelVladivostok);
             Controls.Add(labelLondon);
             Controls.Add(labelMoskow);
-            Controls.Add(textVladivostok);
+            Controls.Add(txtVladivostok);
             Controls.Add(txtLondon);
-            Controls.Add(textMoscow);
+            Controls.Add(txtMoscow);
             Controls.Add(mainMenuStrip);
             KeyPreview = true;
             MainMenuStrip = mainMenuStrip;
@@ -132,8 +132,8 @@
         private ToolStripMenuItem Start;
         private ToolStripMenuItem Stop;
         private TextBox txtLondon;
-        private TextBox textVladivostok;
-        private TextBox textMoscow;
+        private TextBox txtVladivostok;
+        private TextBox txtMoscow;
         private Label labelMoskow;
         private Label labelLondon;
         private Label labelVladivostok;
